@@ -1,3 +1,3 @@
 Laravel
 * blade
-* relation
+* Relations
