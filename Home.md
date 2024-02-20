@@ -1,3 +1,1 @@
-Laravel
-* blade
-* Relations
+Home
