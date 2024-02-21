@@ -1,6 +1,6 @@
 передаем event с компонентом
 
-из blade
+из blade:
 ```
 <a
     href="#"
@@ -14,7 +14,7 @@
     Просмотр
 </a>
 ```
-из компонента
+из компонента:
 ```
 $this->dispatch('showModal', data: [
     'alias' => 'order-form',
