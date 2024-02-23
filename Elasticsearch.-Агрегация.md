@@ -56,17 +56,17 @@
 ```
 ...
 "status": {
-            "doc_count_error_upper_bound": 0,
-            "sum_other_doc_count": 0,
-            "buckets": [
-                {
-                    "key": "not_available",
-                    "doc_count": 24001
-                },
-                {
-                    "key": "available",
-                    "doc_count": 2847
-                }
-            ]
+    "doc_count_error_upper_bound": 0,
+    "sum_other_doc_count": 0,
+    "buckets": [
+        {
+            "key": "not_available",
+            "doc_count": 24001
+        },
+        {
+            "key": "available",
+            "doc_count": 2847
         }
+    ]
+}
 ```
