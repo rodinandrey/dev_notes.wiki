@@ -15,22 +15,22 @@
 
 ```
 "aggregations": {
-        "category": {
-            "doc_count_error_upper_bound": 0,
-            "sum_other_doc_count": 45,
-            "buckets": [
-                {
-                    "key": 3,
-                    "doc_count": 10195
-                },
-                {
-                    "key": 4,
-                    "doc_count": 154
-                },
-                ...
-            ]
-        }
+    "category": {
+        "doc_count_error_upper_bound": 0,
+        "sum_other_doc_count": 45,
+        "buckets": [
+            {
+                "key": 3,
+                "doc_count": 10195
+            },
+            {
+                "key": 4,
+                "doc_count": 154
+            },
+            ...
+        ]
     }
+}
 ```
 
 Добавляем статус в агрегации
@@ -55,18 +55,22 @@
 к категориям добавился статус
 ```
 ...
-"status": {
-    "doc_count_error_upper_bound": 0,
-    "sum_other_doc_count": 0,
-    "buckets": [
-        {
-            "key": "not_available",
-            "doc_count": 24001
-        },
-        {
-            "key": "available",
-            "doc_count": 2847
-        }
-    ]
+
+"aggregations": {
+    ...
+    "status": {
+        "doc_count_error_upper_bound": 0,
+        "sum_other_doc_count": 0,
+        "buckets": [
+            {
+                "key": "not_available",
+                "doc_count": 24001
+            },
+            {
+                "key": "available",
+                "doc_count": 2847
+            }
+        ]
+    }
 }
 ```
