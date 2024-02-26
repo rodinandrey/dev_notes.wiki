@@ -27,3 +27,7 @@ docker logs <container_id>
 ```
 docker exec -it --user=root php chown -R www-data:www-data /var/www/storage/
 ```
+Логи контейнера
+```
+docker logs --since=1h mysql
+```
