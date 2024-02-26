@@ -31,3 +31,7 @@ docker exec -it --user=root php chown -R www-data:www-data /var/www/storage/
 ```
 docker logs --since=1h mysql
 ```
+Запуск npm из консоли контейнера
+```
+docker-compose run --rm npm run watch
+```
