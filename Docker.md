@@ -11,7 +11,9 @@ docker-compose exec php php artisan ...
 ```
 docker exec -it php /bin/bash
 ```
+
 Просмотр логов контейнера 
+
 ```docker logs <container_id>```
 Проблема с доступами Laraver к папке storage
 ```
