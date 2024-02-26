@@ -1,7 +1,19 @@
 docker-compose up -d
 docker-compose down
-docker-compose exec php php artisan config:clear
+
 docker ps
+
+Запуск команд php artisan из консоли контейнера
+```
+docker-compose exec php php artisan ...
+```
+Идем в консоль контейнера
+```
 docker exec -it php /bin/bash
+```
 Просмотр логов контейнера 
 ```docker logs <container_id>```
+Проблема с доступами Laraver к папке storage
+```
+docker exec -it --user=root php chown -R www-data:www-data /var/www/storage/
+```
