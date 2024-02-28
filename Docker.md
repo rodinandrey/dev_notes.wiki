@@ -35,7 +35,7 @@ Vite
 package.json
 ```
 "scripts": {
-    "dev": "vite --host 0.0.0.0",
+    "dev": "vite --host",
     "build": "vite build"
 }
 ```
