@@ -31,7 +31,16 @@ docker exec -it --user=root php chown -R www-data:www-data /var/www/storage/
 ```
 docker logs --since=1h mysql
 ```
-Запуск npm из консоли контейнера
+Vite
+package.json
 ```
-docker-compose run --rm npm run watch
+"scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build"
+}
+```
+Запуск из консоли контейнера
+```
+docker-compose run --rm --service-ports npm run dev
+docker-compose run --rm --service-ports npm run watch
 ```
