@@ -11,3 +11,19 @@
     'bg-success' => $item->isDone(),
 ])>
 ```
+ошибки валидации
+```
+@error('fieldType')
+<div class="invalid-feedback">
+    {{ $message }}
+</div>
+@enderror
+
+<select
+    @class([
+	'form-select',
+	'is-invalid' => !empty($errors->first('fieldType')),
+    ])
+>
+
+``` 
