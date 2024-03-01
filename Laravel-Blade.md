@@ -20,6 +20,7 @@
 @enderror
 
 <select
+    name="fieldType"
     @class([
 	'form-select',
 	'is-invalid' => !empty($errors->first('fieldType')),
