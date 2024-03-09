@@ -23,3 +23,13 @@ $this->dispatch('showModal', data: [
     ]
 ]);
 ```
+Отлавливаем событие загрузки компонента
+```
+Livewire.hook('commit', ({ component, commit, respond, succeed, fail }) => {
+    succeed(({ snapshot, effect }) => {
+        queueMicrotask(() => {
+            initCustomSelectCheckbox()
+        })
+    })
+})
+```
