@@ -19,3 +19,18 @@ if ($validator->fails()) {
     // Ваши действия в случае ошибок
 }
 ```
+
+для FormRequest
+```
+    public function withValidator($validator)
+    {
+        $validator->after(function ($validator) {
+            if (\auth('doctor')->user()->account->amount < Course::calcOrderPrice($validator->safe()->price)) {
+                $validator->errors()->add(
+                    'price',
+                    'Недостаточно средств на балансе'
+                );
+            }
+        });
+    }
+```
