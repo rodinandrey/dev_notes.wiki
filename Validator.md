@@ -34,3 +34,22 @@ if ($validator->fails()) {
         });
     }
 ```
+дополнительные правила валидации Livewire
+```
+        $this->addRulesFromOutside([
+            'imageFile' => [
+                function (string $attribute, mixed $value, Closure $fail) {
+                    if (!$this->imagePreview) {
+                        $fail('Не загружена обложка курса');
+                    }
+                }
+            ],
+            'price' => [
+                function (string $attribute, mixed $value, Closure $fail) {
+                    if ($this->user->account->amount < Course::calcOrderPrice($value)) {
+                        $fail('Недостаточно средств на балансе');
+                    }
+                }
+            ]
+        ]);
+```
